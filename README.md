@@ -3,7 +3,7 @@
 **Work the air regulator inside an ancient water organ.**
 
 [![Code: PolyForm Noncommercial](https://img.shields.io/badge/code-PolyForm%20Noncommercial-193648)](LICENSE)
-[![Live demo](https://img.shields.io/badge/live-experiment-275f7c)](https://antonsoo.github.io/pnigeus/)
+[![Live demo](https://img.shields.io/badge/live-experiment-275f7c)](https://anthonymerx.github.io/pnigeus/)
 
 A “water organ” can be misunderstood as a machine that sends water through
 musical pipes. Hero and Vitruvius describe something more interesting: a pump
@@ -13,7 +13,7 @@ with an experiment, an original cutaway, a Latin reading and the source drawing.
 
 ![Three pump strokes stored behind two different water levels](docs/assets/workshop-1440.png)
 
-[Open the live experiment](https://antonsoo.github.io/pnigeus/).
+[Open the live experiment](https://anthonymerx.github.io/pnigeus/).
 The [initial publication review](docs/publication.md) records the first pump
 workshop edition. The [shape study review](docs/shapes-review.md) records the
 expanded two-workshop edition separately.
@@ -61,7 +61,7 @@ by two or five seconds. Pausing a tab does not consume experimental air.
 
 ## Explore the chamber’s shape
 
-[Open the shape study](https://antonsoo.github.io/pnigeus/shapes.html).
+[Open the shape study](https://anthonymerx.github.io/pnigeus/shapes.html).
 Hero’s Greek instruction calls for a hollow hemisphere, turned upside down.
 Read its eight-word clause beside the printed 1899 page, then compare that
 form with a cylinder and a mathematical cone.
@@ -257,7 +257,7 @@ at both widths.
 For the public site, the same browser reviewer accepts an HTTPS base URL:
 
 ```sh
-node scripts/browser-review.mjs /tmp/pnigeus-review/hosted.json https://antonsoo.github.io/pnigeus/
+node scripts/browser-review.mjs /tmp/pnigeus-review/hosted.json https://anthonymerx.github.io/pnigeus/
 python3 scripts/physics_oracle.py /tmp/pnigeus-review/hosted.json
 python3 scripts/audio-oracle.py /tmp/pnigeus-review/hosted.json
 ```
@@ -318,7 +318,7 @@ External scholarly editions remain online links even when this exhibit is cached
 
 ## Contributing and license
 
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`c6addf6`](https://github.com/antonsoo/pnigeus/tree/c6addf6) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`c6addf6`](https://github.com/anthonymerx/pnigeus/tree/c6addf6) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 Corrections should identify the text, edition and passage, or the physical
 assumption they change. Keep source evidence separate from model choices.

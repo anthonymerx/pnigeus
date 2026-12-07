@@ -12,7 +12,7 @@ if (!/^[a-f0-9]{64}$/.test(expectedOld ?? ""))
     "Supply the old edition digest as the second argument. This reviewer holds two browsers open across a deployment; send Enter on stdin only after the new hosted bytes have been verified.",
   );
 await mkdir(path.dirname(output), { recursive: true });
-const base = "https://antonsoo.github.io/pnigeus/";
+const base = "https://anthonymerx.github.io/pnigeus/";
 async function inspect(page) {
   return page.evaluate(async () => {
     const worker = navigator.serviceWorker.controller;
@@ -94,7 +94,7 @@ try {
     // Keep the exact waiting worker handle. A generic active/no-waiting
     // snapshot can observe the old active worker during the transition.
     const supervisor = await context.newPage();
-    await supervisor.goto("https://antonsoo.github.io/robots.txt");
+    await supervisor.goto("https://anthonymerx.github.io/robots.txt");
     await supervisor.evaluate(async () => {
       window.pendingEdition = (await navigator.serviceWorker.getRegistration("/pnigeus/"))?.waiting;
       if (!window.pendingEdition)

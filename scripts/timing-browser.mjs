@@ -168,7 +168,7 @@ for (const [name, engine] of [
         assert.equal(await text(page, "#timing-within"), "12.000");
         await page.locator("#timing-share").click();
         const shared = new URL(await page.locator("#timing-link").getAttribute("href"));
-        assert.equal(shared.hostname, "antonsoo.github.io");
+        assert.equal(shared.hostname, "anthonymerx.github.io");
         assert.equal(shared.searchParams.get("strokes"), "0.1.2.1.1.2");
 
         const csvFile = await downloaded(page, "#timing-csv", `${id}-intervals.csv`);
