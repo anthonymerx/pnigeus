@@ -17,7 +17,8 @@ with an experiment, an original cutaway, a Latin reading and the source drawing.
 The [initial publication review](docs/publication.md) records the first pump
 workshop edition. The [shape study review](docs/shapes-review.md) records the
 expanded two-workshop edition separately.
-The [saved illustrated reading](examples/one-pipe-reading.html), its
+The [saved illustrated reading](examples/one-pipe-reading.html) ·
+[Reopen these settings](https://anthonymerx.github.io/pnigeus/?tank=6&events=P.P.P.K1.W5&compare=1#experiment), its
 [printable PDF](examples/one-pipe-reading.pdf), and a
 [five-second sound example](examples/one-pipe-release.wav) can be inspected locally.
 
@@ -324,5 +325,5 @@ Corrections should identify the text, edition and passage, or the physical
 assumption they change. Keep source evidence separate from model choices.
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Code, diagrams and new English explanations: [PolyForm Noncommercial 1.0.0](LICENSE), © 2026 Anthony Mercer.
+Code, diagrams and new English explanations: [PolyForm Noncommercial 1.0.0](LICENSE), © 2026-2027 Anthony Mercer.
 The historical illustration and fonts retain their [separate notices](THIRD_PARTY.md).

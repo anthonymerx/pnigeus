@@ -53,7 +53,7 @@ export function notebookJson(book: TimingNotebook, edition: string): string {
       parameters,
       ...copyNotebook(book),
       notice:
-        "Model and software: PolyForm Noncommercial 1.0.0, Copyright 2026 Anthony Mercer. Learner explanations remain their authors' work.",
+        "Model and software: PolyForm Noncommercial 1.0.0, Copyright 2026-2027 Anthony Mercer. Learner explanations remain their authors' work.",
     },
     null,
     2,
